@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене | Мій сайт</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html" class="active">Про мене</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Про мене</h1>
+        <p>На цій сторінці продемонстровано роботу з медіа-елементами та побудову сітки за допомогою Flexbox.</p>
+
+        <div class="flex-container">
+            <section class="media-card">
+                <h3>Відео презентація</h3>
+                <video controls width="100%">
+                    <source src="../assets/media/video.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відео.
+                </video>
+            </section>
+
+            <section class="media-card">
+                <h3>Аудіо трек</h3>
+                <audio controls>
+                    <source src="../assets/media/audio.mp3" type="audio/mpeg">
+                </audio>
+                <p>Музика для натхнення під час роботи над CSS.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Твоє Ім'я. Усі права захищені.</p>
+        </div>
+    </footer>
+</body>
+</html>

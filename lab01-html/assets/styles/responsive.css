@@ -1,0 +1,18 @@
+@media (max-width: 768px) {
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+
+    .container { width: 95%; }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
