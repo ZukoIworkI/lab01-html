@@ -3,58 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Мій перший навчальний сайт на HTML. Тут я вивчаю структуру та семантику.">
     <title>Головна | Мій сайт</title>
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
 </head>
 <body>
     <header>
-        <nav>
-            <a href="index.html">Головна</a> |
-            <a href="pages/about.html">Про мене</a> |
-            <a href="pages/contact.html">Контакти</a>
-        </nav>
+        <div class="container">
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Головна</a></li>
+                    <li><a href="pages/about.html">Про мене</a></li>
+                    <li><a href="pages/contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Вітаю на моєму першому сайті!</h1>
-        <p>Цей сайт створено для вивчення <strong>HTML5</strong>. Я вчуся використовувати <em>семантичні елементи</em>.</p>
-        
-        <h2>Мої цілі:</h2>
-        <ul>
-            <li>Вивчити структуру документа</li>
-            <li>Навчитися створювати форми</li>
-            <li>Вбудовувати відео та аудіо</li>
-        </ul>
+    <main class="container">
+        <section class="hero-section">
+            <h1>Вітаю на моєму першому сайті!</h1>
+            <p>Цей сайт створено для вивчення <strong>HTML5 та CSS3</strong>. Тепер він виглядає набагато краще завдяки стилям.</p>
+        </section>
 
-        <h2>Розклад занять:</h2>
-        <table border="1">
-            <caption>Мій графік навчання</caption>
-            <thead>
-                <tr>
-                    <th>День</th>
-                    <th>Дисципліна</th>
-                    <th>Час</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Понеділок</td>
-                    <td>Front-end розробка</td>
-                    <td>10:00</td>
-                </tr>
-            </tbody>
-        </table>
+        <section class="info-card">
+            <h2>Мої цілі:</h2>
+            <ul>
+                <li>Вивчити структуру документа</li>
+                <li>Навчитися працювати з CSS Flexbox</li>
+                <li>Створити адаптивний інтерфейс</li>
+            </ul>
+        </section>
 
-        <figure>
-            <img src="https://picsum.photos/400/200" alt="Приклад фото" width="400">
-            <figcaption>Рис. 1 - Демонстрація зображення</figcaption>
-        </figure>
+        <section class="table-section">
+            <h2>Розклад занять</h2>
+            <table>
+                <caption>Мій графік навчання</caption>
+                <thead>
+                    <tr>
+                        <th>День</th>
+                        <th>Дисципліна</th>
+                        <th>Час</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Понеділок</td>
+                        <td>Front-end розробка</td>
+                        <td>10:00</td>
+                    </tr>
+                    <tr>
+                        <td>Вівторок</td>
+                        <td>Дизайн інтерфейсів</td>
+                        <td>12:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="image-block">
+            <figure>
+                <img src="./assets/img/ocean.jpg" alt="Демонстрація зображення">
+                <figcaption>Рис. 1 - Демонстрація стилізованого зображення</figcaption>
+            </figure>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Твоє Ім'я</p>
-        <button>Змінити текст</button>
+        <div class="container">
+            <p>&copy; 2026 Твоє Ім'я. Лабораторна робота №2.</p>
+        </div>
     </footer>
 </body>
 </html>
